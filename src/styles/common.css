@@ -54,7 +54,7 @@
   }
 
   .dp--main * {
-    direction: var(--dp-direction, ltr);
+    direction: var(--dp-direction);
   }
 
   &:hover {
